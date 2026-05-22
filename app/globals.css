@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+:root {
+  --ucl-blue: #003e7e;
+  --ucl-gold: #c8a84b;
+}
+
+body {
+  font-family: "Inter", Arial, Helvetica, sans-serif;
+  background-color: #f1f5f9;
+  color: #1e293b;
+}
